@@ -4,6 +4,8 @@ from selenium.webdriver.common.by import By
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 
+import utils.transport
+import utils.session
 # Start a browser session
 driver = webdriver.Chrome()  # Or specify the path to your WebDriver executable
 
